@@ -108,14 +108,6 @@ Details and thresholds are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 | [docs/PRESENTATION.md](docs/PRESENTATION.md) | A ready-made slide outline for an international audience, mapped to the images |
 | [docs/images](docs/images) | The five 3D design images, full size and web previews |
 
-## Honest limits
-
-- The AI score is a **style estimate**. It must never be used alone to accuse anyone.
-- Scanned PDFs and images need OCR, which is not included. Only text-based PDFs can be read.
-- Old binary Office files (.doc, .xls, .ppt) cannot be converted to PDF.
-- Online coverage depends on free sources. Some are rate-limited or block servers at times, and the report says so when that happens.
-- A similarity score is a pointer for a human reader, not a verdict.
-
 ---
 
 &copy; GetItRight. Documentation and design images in this repository are provided for presentation and reference.
