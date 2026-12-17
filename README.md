@@ -109,5 +109,5 @@ Details and thresholds are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 | [docs/images](docs/images) | The five 3D design images, full size and web previews |
 
 ---
-
-&copy; GetItRight. Documentation and design images in this repository are provided for presentation and reference.
+## License
+_© 2026 DUO. All Rights Reserved_
